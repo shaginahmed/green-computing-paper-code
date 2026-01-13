@@ -1,0 +1,23 @@
+# .gitignore file for Git repository
+# Ignore node_modules directory
+node_modules/
+# Ignore log files
+*.log
+# Ignore environment variable files
+.env
+venv/
+# Ignore build output directories
+dist/
+build/
+# Ignore temporary files
+*.tmp
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
+# Ignore IDE specific files
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
